@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Effects &amp; Overlays — APWEBX UI Kit</title>
+  <meta name="theme-color" content="#080808">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-wordmark">
+        <span>APWEB<span class="brand-x">X</span></span>
+        <span class="brand-tag">UI KIT</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../index.html#components" class="nav-link">Components</a>
+        <a href="buttons.html" class="nav-link">Buttons</a>
+        <a href="cards.html" class="nav-link">Cards</a>
+        <a href="forms.html" class="nav-link">Forms</a>
+        <a href="effects.html" class="nav-link active">Effects</a>
+        <a href="../index.html#docs" class="nav-link">Documentation</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener" class="apx-btn apx-btn-secondary apx-btn-sm hide-sm">
+          <i data-lucide="github"></i><span>GitHub</span>
+        </a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-nav">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="../index.html" class="nav-link">Home</a>
+    <a href="../index.html#components" class="nav-link">All Components</a>
+    <a href="buttons.html" class="nav-link">Buttons</a>
+    <a href="cards.html" class="nav-link">Cards</a>
+    <a href="forms.html" class="nav-link">Forms</a>
+    <a href="effects.html" class="nav-link active">Effects</a>
+    <a href="../index.html#docs" class="nav-link">Documentation</a>
+    <a href="../index.html#about" class="nav-link">About APWEBX</a>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span style="color:#FFFFFF;">Effects</span>
+        </div>
+        <h1>Effects &amp; Overlays</h1>
+        <p>Navigation bars, modal dialogs, loading spinners, animated progress bars, tooltips, toast notifications, and animated backgrounds.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="component-grid">
+          <article class="component-card is-wide" data-category="effects" data-snippet="navbars">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">06</span> Navigation Bars</h3>
+                <p>Responsive frosted navigation header with brand wordmark and CTA.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <nav class="apx-navbar" aria-label="Sample Navigation Bar">
+                  <a href="../index.html" class="apx-navbar-brand">APWEB<span>X</span></a>
+                  <ul class="apx-navbar-links">
+                    <li><a href="../index.html" class="active">Home</a></li>
+                    <li><a href="../index.html#components">Features</a></li>
+                    <li><a href="../index.html#docs">Docs</a></li>
+                    <li><a href="../index.html#about">About</a></li>
+                  </ul>
+                  <a href="../index.html#components" class="apx-btn apx-btn-primary apx-btn-sm">Sign In</a>
+                </nav>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-navbar</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card" data-category="effects" data-snippet="modals">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">09</span> Modal Dialogs</h3>
+                <p>Accessible backdrop modal with ESC and click-outside close.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-primary" data-apx-modal-open="effects-modal">
+                  <i data-lucide="square-arrow-out-up-right"></i> Open Modal Dialog
+                </button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-modal-overlay</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card" data-category="effects" data-snippet="spinners">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">10</span> Loading Spinners</h3>
+                <p>Ring, neon glow, and bouncing dots loading indicators.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage" style="gap:32px;">
+                <div class="apx-spinner" aria-label="Ring Spinner"></div>
+                <div class="apx-spinner-glow" aria-label="Glow Spinner"></div>
+                <div class="apx-dots-loader" aria-label="Dots Loader">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-spinner</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card" data-category="effects" data-snippet="progress-bars">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">11</span> Progress Bars</h3>
+                <p>Smooth gradient progress bars with animated striped variant.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-progress-wrap">
+                  <div class="apx-progress-label">
+                    <span>Build Progress</span>
+                    <span id="eff-prog-label">75%</span>
+                  </div>
+                  <div class="apx-progress">
+                    <div class="apx-progress-bar is-striped" id="eff-prog-bar" style="width: 75%;"></div>
+                  </div>
+                </div>
+                <button class="apx-btn apx-btn-secondary apx-btn-sm" style="align-self:flex-start;" data-apx-progress-target="eff-prog-bar" data-apx-progress-label="eff-prog-label">
+                  <i data-lucide="play"></i> Advance Progress (+25%)
+                </button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-progress</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card" data-category="effects" data-snippet="tooltips">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">17</span> Tooltips</h3>
+                <p>Pure CSS tooltips that trigger smoothly on hover and focus.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage" style="gap:20px;">
+                <div class="apx-tooltip">
+                  <button class="apx-btn apx-btn-secondary">Hover Top</button>
+                  <span class="apx-tooltip-content" role="tooltip">Copy snippet to clipboard</span>
+                </div>
+                <div class="apx-tooltip apx-tooltip-bottom">
+                  <button class="apx-btn apx-btn-outline">Hover Bottom</button>
+                  <span class="apx-tooltip-content" role="tooltip">Built with pure CSS</span>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-tooltip</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card is-wide" data-category="effects" data-snippet="toasts">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">19</span> Toast Notifications</h3>
+                <p>Auto-dismissing corner notifications with semantic borders.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-primary" data-apx-toast-title="Copied!" data-apx-toast-msg="Component snippet ready to paste." data-apx-toast-type="success">
+                  <i data-lucide="bell-ring"></i> Success Toast
+                </button>
+                <button class="apx-btn apx-btn-secondary" data-apx-toast-title="Heads Up" data-apx-toast-msg="New APWEBX UI Kit update available." data-apx-toast-type="error">
+                  <i data-lucide="alert-triangle"></i> Red Alert Toast
+                </button>
+                <button class="apx-btn apx-btn-outline" data-apx-toast-title="Warning" data-apx-toast-msg="Check your configuration before deploying." data-apx-toast-type="warning">
+                  <i data-lucide="info"></i> Warning Toast
+                </button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-toast</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card is-wide" data-category="effects" data-snippet="animated-backgrounds">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">20</span> Animated Backgrounds</h3>
+                <p>Ambient red aurora mesh and scrolling SaaS grid backdrops.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-grid-2">
+                <div class="apx-bg-aurora">
+                  <div class="apx-bg-content">
+                    <h3 class="apx-card-title">Red Aurora Mesh</h3>
+                    <p class="apx-card-text">Smooth GPU-accelerated ambient glow.</p>
+                  </div>
+                </div>
+                <div class="apx-bg-grid">
+                  <div class="apx-bg-content">
+                    <h3 class="apx-card-title">Moving SaaS Grid</h3>
+                    <p class="apx-card-text">Subtle infinite grid pan with radial red core.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-bg-aurora / .apx-bg-grid</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="apx-modal-overlay" id="effects-modal" aria-hidden="true">
+    <div class="apx-modal" role="dialog" aria-modal="true" aria-labelledby="effects-modal-title">
+      <div class="apx-modal-header">
+        <h3 class="apx-modal-title" id="effects-modal-title">Confirm Action</h3>
+        <button class="apx-modal-close" data-apx-modal-close="effects-modal" aria-label="Close modal">
+          <i data-lucide="x" style="width:16px;height:16px;"></i>
+        </button>
+      </div>
+      <div class="apx-modal-body">
+        Are you ready to publish this release to your public <strong>apwebx-ui-kit</strong> GitHub repository?
+      </div>
+      <div class="apx-modal-footer">
+        <button class="apx-btn apx-btn-secondary apx-btn-sm" data-apx-modal-close="effects-modal">Cancel</button>
+        <button class="apx-btn apx-btn-primary apx-btn-sm" data-apx-modal-close="effects-modal" data-apx-toast-title="Published!" data-apx-toast-msg="Release action confirmed." data-apx-toast-type="success">Publish Now</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; 2026 APWEBX &bull; IDEAS &bull; WEBSITES &bull; SOLUTIONS</span>
+        <div style="display:flex;gap:18px;">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#docs">Documentation</a>
+          <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

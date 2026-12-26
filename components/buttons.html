@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buttons — APWEBX UI Kit</title>
+  <meta name="theme-color" content="#080808">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand-wordmark">
+        <span>APWEB<span class="brand-x">X</span></span>
+        <span class="brand-tag">UI KIT</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../index.html#components" class="nav-link">Components</a>
+        <a href="buttons.html" class="nav-link active">Buttons</a>
+        <a href="cards.html" class="nav-link">Cards</a>
+        <a href="forms.html" class="nav-link">Forms</a>
+        <a href="effects.html" class="nav-link">Effects</a>
+        <a href="../index.html#docs" class="nav-link">Documentation</a>
+        <a href="../index.html#about" class="nav-link">About</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener" class="apx-btn apx-btn-secondary apx-btn-sm hide-sm">
+          <i data-lucide="github"></i><span>GitHub</span>
+        </a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-nav">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="../index.html" class="nav-link">Home</a>
+    <a href="../index.html#components" class="nav-link">All Components</a>
+    <a href="buttons.html" class="nav-link active">Buttons</a>
+    <a href="cards.html" class="nav-link">Cards</a>
+    <a href="forms.html" class="nav-link">Forms</a>
+    <a href="effects.html" class="nav-link">Effects</a>
+    <a href="../index.html#docs" class="nav-link">Documentation</a>
+    <a href="../index.html#about" class="nav-link">About APWEBX</a>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span style="color:#FFFFFF;">Buttons</span>
+        </div>
+        <h1>Buttons</h1>
+        <p>Primary, secondary, outline, ghost, gradient, pill, and icon buttons engineered with accessible focus states and APWEBX red hover glow.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="component-grid">
+          <article class="component-card" data-category="buttons" data-snippet="primary-buttons">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">01</span> Primary Buttons</h3>
+                <p>High-contrast red actions with subtle glow hover states.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-primary">Get Started</button>
+                <button class="apx-btn apx-btn-primary apx-btn-pill"><i data-lucide="zap"></i> Launch App</button>
+                <button class="apx-btn apx-btn-primary apx-btn-soft">Soft Red</button>
+                <button class="apx-btn apx-btn-primary apx-btn-sm">Small</button>
+                <button class="apx-btn apx-btn-primary apx-btn-lg">Large CTA</button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-btn-primary</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card" data-category="buttons" data-snippet="secondary-buttons">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">02</span> Secondary Buttons</h3>
+                <p>Subtle dark, outline, ghost, and disabled variants.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-secondary">Secondary</button>
+                <button class="apx-btn apx-btn-outline">Outline</button>
+                <button class="apx-btn apx-btn-ghost">Ghost Button</button>
+                <button class="apx-btn apx-btn-secondary" disabled>Disabled</button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-btn-secondary</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="component-card is-wide" data-category="buttons" data-snippet="gradient-buttons">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">03</span> Gradient Buttons</h3>
+                <p>Multi-stop APWEBX red gradients and glowing bordered actions.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-gradient"><i data-lucide="sparkles"></i> Upgrade Pro</button>
+                <button class="apx-btn apx-btn-gradient apx-btn-pill apx-btn-lg">Explore Components</button>
+                <button class="apx-btn apx-btn-gradient-border">Gradient Border</button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-btn-gradient</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; 2026 APWEBX &bull; IDEAS &bull; WEBSITES &bull; SOLUTIONS</span>
+        <div style="display:flex;gap:18px;">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#docs">Documentation</a>
+          <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

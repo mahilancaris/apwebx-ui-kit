@@ -1,0 +1,1493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APWEBX UI Kit — Modern Open-Source UI Components</title>
+  <meta name="description" content="Beautiful, reusable, responsive Black & Red UI components built with HTML5, CSS3, and Vanilla JavaScript by APWEBX.">
+  <meta name="theme-color" content="#080808">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-wordmark" aria-label="APWEBX UI Kit Home">
+        <span>APWEB<span class="brand-x">X</span></span>
+        <span class="brand-tag">UI KIT</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#components" class="nav-link">Components</a>
+        <a href="components/buttons.html" class="nav-link">Buttons</a>
+        <a href="components/cards.html" class="nav-link">Cards</a>
+        <a href="components/forms.html" class="nav-link">Forms</a>
+        <a href="components/effects.html" class="nav-link">Effects</a>
+        <a href="#docs" class="nav-link">Documentation</a>
+        <a href="#about" class="nav-link">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener" class="apx-btn apx-btn-secondary apx-btn-sm hide-sm">
+          <i data-lucide="github"></i>
+          <span>GitHub</span>
+        </a>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-nav">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile Navigation">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#components" class="nav-link">All Components</a>
+    <a href="components/buttons.html" class="nav-link">Buttons</a>
+    <a href="components/cards.html" class="nav-link">Cards</a>
+    <a href="components/forms.html" class="nav-link">Forms</a>
+    <a href="components/effects.html" class="nav-link">Effects</a>
+    <a href="#docs" class="nav-link">Documentation</a>
+    <a href="#about" class="nav-link">About APWEBX</a>
+    <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener" class="apx-btn apx-btn-primary apx-btn-block" style="margin-top:8px;">
+      <i data-lucide="github"></i> View on GitHub
+    </a>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <i data-lucide="sparkles" style="width:14px;height:14px;"></i>
+          <span>Open-Source v1.0.0 &bull; MIT License</span>
+        </div>
+        <h1 class="hero-title">Build Better <span class="accent">Websites.</span></h1>
+        <p class="hero-subtitle">Beautiful, reusable UI components for modern developers.</p>
+        <div class="hero-actions">
+          <a href="#components" class="apx-btn apx-btn-gradient apx-btn-lg apx-btn-pill">
+            <i data-lucide="layout-grid"></i>
+            <span>Explore Components</span>
+          </a>
+          <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener" class="apx-btn apx-btn-secondary apx-btn-lg apx-btn-pill">
+            <i data-lucide="github"></i>
+            <span>View on GitHub</span>
+          </a>
+        </div>
+
+        <div class="hero-stats" aria-label="Library Highlights">
+          <div class="hero-stat"><strong>32</strong><span>UI Components</span></div>
+          <div class="hero-stat"><strong>0</strong><span>Build Tools</span></div>
+          <div class="hero-stat"><strong>100%</strong><span>Responsive</span></div>
+          <div class="hero-stat"><strong>MIT</strong><span>Open Source</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Pages Quick Links -->
+    <section class="section" style="padding-bottom: 24px;">
+      <div class="container">
+        <div class="category-grid">
+          <a href="components/buttons.html" class="category-card">
+            <div class="apx-card-icon"><i data-lucide="mouse-pointer-click"></i></div>
+            <h3>Buttons</h3>
+            <p>Primary, secondary, outline, ghost, gradient, pill, and icon action styles.</p>
+            <span class="category-link">Browse Buttons <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></span>
+          </a>
+          <a href="components/cards.html" class="category-card">
+            <div class="apx-card-icon"><i data-lucide="credit-card"></i></div>
+            <h3>Cards</h3>
+            <p>Glassmorphism, rotating glow animated cards, pricing tiers, and profiles.</p>
+            <span class="category-link">Browse Cards <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></span>
+          </a>
+          <a href="components/forms.html" class="category-card">
+            <div class="apx-card-icon"><i data-lucide="sliders-horizontal"></i></div>
+            <h3>Forms &amp; UI</h3>
+            <p>Inputs, search bars, toggle switches, badges, alerts, and dropdown menus.</p>
+            <span class="category-link">Browse Forms <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></span>
+          </a>
+          <a href="components/effects.html" class="category-card">
+            <div class="apx-card-icon"><i data-lucide="zap"></i></div>
+            <h3>Effects &amp; Overlays</h3>
+            <p>Modals, spinners, progress bars, tooltips, toasts, navbars, and backgrounds.</p>
+            <span class="category-link">Browse Effects <i data-lucide="arrow-right" style="width:14px;height:14px;"></i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Component Library (All 20 Components) -->
+    <section id="components" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Component Library</span>
+            <h2 class="section-title">Copy-Ready Components</h2>
+            <p class="section-desc">Switch between live preview, HTML, and CSS tabs. Copy any snippet directly into your project.</p>
+          </div>
+          <span class="apx-badge apx-badge-red apx-badge-dot">32 Production Components</span>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="components-toolbar">
+          <div class="apx-search toolbar-search">
+            <i data-lucide="search" class="apx-search-icon"></i>
+            <input id="component-search" type="search" class="apx-search-input" placeholder="Search components (e.g. modal, card, button)..." aria-label="Search components">
+            <span class="apx-search-kbd">Ctrl K</span>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter components by category">
+            <button class="filter-pill active" data-filter="all">All (32)</button>
+            <button class="filter-pill" data-filter="buttons">Buttons</button>
+            <button class="filter-pill" data-filter="cards">Cards</button>
+            <button class="filter-pill" data-filter="forms">Forms</button>
+            <button class="filter-pill" data-filter="effects">Effects</button>
+          </div>
+        </div>
+
+        <div id="empty-search" class="empty-search">
+          <i data-lucide="search-x" style="width:32px;height:32px;color:#E50914;margin-bottom:8px;"></i>
+          <h3 style="margin:0 0 6px;color:#FFFFFF;">No matching components</h3>
+          <p style="margin:0;">Try searching for &ldquo;button&rdquo;, &ldquo;card&rdquo;, &ldquo;modal&rdquo;, or &ldquo;toast&rdquo;.</p>
+        </div>
+
+        <div class="component-grid">
+
+          <!-- 01. Primary Buttons -->
+          <article class="component-card" data-category="buttons" data-snippet="primary-buttons" data-keywords="primary button cta red soft pill">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">01</span> Primary Buttons</h3>
+                <p>High-contrast red actions with subtle glow hover states.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-primary">Get Started</button>
+                <button class="apx-btn apx-btn-primary apx-btn-pill"><i data-lucide="zap"></i> Launch App</button>
+                <button class="apx-btn apx-btn-primary apx-btn-soft">Soft Red</button>
+                <button class="apx-btn apx-btn-primary apx-btn-sm">Small</button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-btn-primary</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. Secondary Buttons -->
+          <article class="component-card" data-category="buttons" data-snippet="secondary-buttons" data-keywords="secondary outline ghost disabled button">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">02</span> Secondary Buttons</h3>
+                <p>Subtle dark, outline, ghost, and disabled variants.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-secondary">Secondary</button>
+                <button class="apx-btn apx-btn-outline">Outline</button>
+                <button class="apx-btn apx-btn-ghost">Ghost Button</button>
+                <button class="apx-btn apx-btn-secondary" disabled>Disabled</button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-btn-secondary</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. Gradient Buttons -->
+          <article class="component-card" data-category="buttons" data-snippet="gradient-buttons" data-keywords="gradient neon glow button border">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">03</span> Gradient Buttons</h3>
+                <p>Multi-stop APWEBX red gradients with neon hover glow.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-gradient"><i data-lucide="sparkles"></i> Upgrade Pro</button>
+                <button class="apx-btn apx-btn-gradient apx-btn-pill apx-btn-lg">Explore Now</button>
+                <button class="apx-btn apx-btn-gradient-border">Gradient Border</button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-btn-gradient</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. Glassmorphism Cards -->
+          <article class="component-card" data-category="cards" data-snippet="glass-cards" data-keywords="glassmorphism blur card translucent">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">04</span> Glassmorphism Cards</h3>
+                <p>Frosted charcoal panel with blur and red hover border.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage" style="background: radial-gradient(circle at 25% 25%, rgba(229,9,20,0.3), transparent 55%), #0B0B0B;">
+                <div class="apx-glass-card" style="width:100%;">
+                  <div class="apx-card-icon"><i data-lucide="layers"></i></div>
+                  <h3 class="apx-card-title">Glassmorphism Surface</h3>
+                  <p class="apx-card-text">Translucent charcoal backdrop with blur, crisp hairline border, and subtle red glow on hover.</p>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-glass-card</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. Animated Cards -->
+          <article class="component-card" data-category="cards" data-snippet="animated-cards" data-keywords="animated border glow conic card">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">05</span> Animated Cards</h3>
+                <p>Rotating conic-gradient red border powered by pure CSS.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <div class="apx-animated-card" style="width:100%;">
+                  <div class="apx-animated-card-inner">
+                    <div class="apx-card-icon"><i data-lucide="cpu"></i></div>
+                    <h3 class="apx-card-title">Rotating Glow Border</h3>
+                    <p class="apx-card-text">Pure CSS conic-gradient border animation engineered for zero JavaScript overhead.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-animated-card</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06. Navigation Bars -->
+          <article class="component-card is-wide" data-category="effects" data-snippet="navbars" data-keywords="navbar navigation header menu responsive">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">06</span> Navigation Bars</h3>
+                <p>Responsive frosted navigation header with brand wordmark and CTA.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <nav class="apx-navbar" aria-label="Sample Navigation Bar">
+                  <a href="#components" class="apx-navbar-brand">APWEB<span>X</span></a>
+                  <ul class="apx-navbar-links">
+                    <li><a href="#components" class="active">Home</a></li>
+                    <li><a href="#components">Features</a></li>
+                    <li><a href="#docs">Docs</a></li>
+                    <li><a href="#about">Pricing</a></li>
+                  </ul>
+                  <a href="#components" class="apx-btn apx-btn-primary apx-btn-sm">Sign In</a>
+                </nav>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-navbar</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07. Badges -->
+          <article class="component-card" data-category="forms" data-snippet="badges" data-keywords="badge pill status tag label">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">07</span> Badges</h3>
+                <p>Status pills and indicator tags with optional glowing dot.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <span class="apx-badge apx-badge-red apx-badge-dot">Live</span>
+                <span class="apx-badge apx-badge-solid">New v1.0</span>
+                <span class="apx-badge apx-badge-success">Stable</span>
+                <span class="apx-badge apx-badge-warning">Beta</span>
+                <span class="apx-badge apx-badge-neutral">Open Source</span>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-badge</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08. Alerts -->
+          <article class="component-card" data-category="forms" data-snippet="alerts" data-keywords="alert banner error success warning info">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">08</span> Alerts</h3>
+                <p>Accessible feedback banners for errors, success, and info.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-alert apx-alert-error" role="alert">
+                  <i data-lucide="alert-circle"></i>
+                  <div>
+                    <span class="apx-alert-title">Deployment Failed</span>
+                    <span class="apx-alert-desc">Check your build logs and try again.</span>
+                  </div>
+                </div>
+                <div class="apx-alert apx-alert-success" role="status">
+                  <i data-lucide="check-circle-2"></i>
+                  <div>
+                    <span class="apx-alert-title">Published Successfully</span>
+                    <span class="apx-alert-desc">Your site is live on GitHub Pages.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-alert</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 09. Modal Dialogs -->
+          <article class="component-card" data-category="effects" data-snippet="modals" data-keywords="modal dialog popup overlay confirm">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">09</span> Modal Dialogs</h3>
+                <p>Accessible backdrop modal with ESC and click-outside close.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-primary" data-apx-modal-open="demo-modal">
+                  <i data-lucide="square-arrow-out-up-right"></i> Open Modal Dialog
+                </button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-modal-overlay</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Loading Spinners -->
+          <article class="component-card" data-category="effects" data-snippet="spinners" data-keywords="spinner loader loading dots animation">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">10</span> Loading Spinners</h3>
+                <p>Ring, neon glow, and bouncing dots loading indicators.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage" style="gap:32px;">
+                <div class="apx-spinner" aria-label="Ring Spinner"></div>
+                <div class="apx-spinner-glow" aria-label="Glow Spinner"></div>
+                <div class="apx-dots-loader" aria-label="Dots Loader">
+                  <span></span><span></span><span></span>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-spinner</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11. Progress Bars -->
+          <article class="component-card" data-category="effects" data-snippet="progress-bars" data-keywords="progress bar meter striped loading">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">11</span> Progress Bars</h3>
+                <p>Smooth gradient progress bars with animated striped variant.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-progress-wrap">
+                  <div class="apx-progress-label">
+                    <span>Build Progress</span>
+                    <span id="demo-prog-label">75%</span>
+                  </div>
+                  <div class="apx-progress">
+                    <div class="apx-progress-bar is-striped" id="demo-prog-bar" style="width: 75%;"></div>
+                  </div>
+                </div>
+                <button class="apx-btn apx-btn-secondary apx-btn-sm" style="align-self:flex-start;" data-apx-progress-target="demo-prog-bar" data-apx-progress-label="demo-prog-label">
+                  <i data-lucide="play"></i> Advance Progress (+25%)
+                </button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-progress</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12. Toggle Switches -->
+          <article class="component-card" data-category="forms" data-snippet="toggles" data-keywords="toggle switch checkbox on off">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">12</span> Toggle Switches</h3>
+                <p>Accessible checkbox-backed switches with red neon active glow.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage" style="gap:24px;">
+                <label class="apx-switch">
+                  <input type="checkbox" checked>
+                  <span class="apx-switch-track"></span>
+                  <span>Red Glow Effects</span>
+                </label>
+                <label class="apx-switch">
+                  <input type="checkbox">
+                  <span class="apx-switch-track"></span>
+                  <span>Email Alerts</span>
+                </label>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-switch</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13. Input Fields -->
+          <article class="component-card" data-category="forms" data-snippet="inputs" data-keywords="input form field textarea email">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">13</span> Input Fields</h3>
+                <p>Dark theme text inputs and textareas with red focus rings.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-field">
+                  <label class="apx-label" for="demo-email">Email Address</label>
+                  <input id="demo-email" type="email" class="apx-input" placeholder="you@apwebx.lk">
+                  <span class="apx-field-hint">We never share your email address.</span>
+                </div>
+                <div class="apx-field">
+                  <label class="apx-label" for="demo-msg">Project Details</label>
+                  <textarea id="demo-msg" class="apx-textarea" placeholder="Tell us about your project..."></textarea>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-input</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14. Search Bars -->
+          <article class="component-card" data-category="forms" data-snippet="search-bars" data-keywords="search bar input kbd shortcut">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">14</span> Search Bars</h3>
+                <p>Pill search input with icon highlight and keyboard hint badge.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <div class="apx-search">
+                  <i data-lucide="search" class="apx-search-icon"></i>
+                  <input type="search" class="apx-search-input" placeholder="Search documentation...">
+                  <span class="apx-search-kbd">Ctrl K</span>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-search</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 15. Pricing Cards -->
+          <article class="component-card" data-category="cards" data-snippet="pricing-cards" data-keywords="pricing card plan tier saas">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">15</span> Pricing Cards</h3>
+                <p>Featured SaaS pricing card with red gradient accent glow.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-pricing-card is-featured">
+                  <span class="apx-badge apx-badge-solid apx-pricing-badge">Popular</span>
+                  <p class="apx-pricing-tier">Pro Studio</p>
+                  <div class="apx-pricing-price">$29 <span>/ month</span></div>
+                  <p class="apx-pricing-desc">Everything growing teams need to ship faster.</p>
+                  <ul class="apx-pricing-features">
+                    <li><i data-lucide="check"></i> Unlimited UI components</li>
+                    <li><i data-lucide="check"></i> Commercial license included</li>
+                    <li><i data-lucide="check"></i> Priority APWEBX support</li>
+                  </ul>
+                  <button class="apx-btn apx-btn-gradient apx-btn-block">Choose Pro</button>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-pricing-card</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 16. Profile Cards -->
+          <article class="component-card" data-category="cards" data-snippet="profile-cards" data-keywords="profile card avatar user team stats">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">16</span> Profile Cards</h3>
+                <p>Team or developer profile card with red banner and stats.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-center">
+                <div class="apx-profile-card">
+                  <div class="apx-profile-banner"></div>
+                  <div class="apx-profile-body">
+                    <div class="apx-profile-avatar">AX</div>
+                    <h3 class="apx-profile-name">APWEBX Team</h3>
+                    <p class="apx-profile-role">UI Engineering Studio</p>
+                    <div class="apx-profile-stats">
+                      <div class="apx-profile-stat"><strong>20+</strong><span>Components</span></div>
+                      <div class="apx-profile-stat"><strong>MIT</strong><span>License</span></div>
+                      <div class="apx-profile-stat"><strong>100%</strong><span>Open</span></div>
+                    </div>
+                    <a href="https://apwebx.lk" target="_blank" rel="noopener" class="apx-btn apx-btn-primary apx-btn-sm apx-btn-block">Visit Website</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-profile-card</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 17. Tooltips -->
+          <article class="component-card" data-category="effects" data-snippet="tooltips" data-keywords="tooltip hover focus hint">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">17</span> Tooltips</h3>
+                <p>Pure CSS tooltips that trigger smoothly on hover and focus.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage" style="gap:20px;">
+                <div class="apx-tooltip">
+                  <button class="apx-btn apx-btn-secondary">Hover Top</button>
+                  <span class="apx-tooltip-content" role="tooltip">Copy snippet to clipboard</span>
+                </div>
+                <div class="apx-tooltip apx-tooltip-bottom">
+                  <button class="apx-btn apx-btn-outline">Hover Bottom</button>
+                  <span class="apx-tooltip-content" role="tooltip">Built with pure CSS</span>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-tooltip</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 18. Dropdown Menus -->
+          <article class="component-card" data-category="forms" data-snippet="dropdowns" data-keywords="dropdown menu select actions list">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">18</span> Dropdown Menus</h3>
+                <p>Click-activated action menu with icons and danger item.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage" style="min-height:240px;align-items:flex-start;padding-top:34px;">
+                <div class="apx-dropdown">
+                  <button class="apx-btn apx-btn-secondary" data-apx-dropdown-toggle aria-expanded="false">
+                    Quick Actions <i data-lucide="chevron-down"></i>
+                  </button>
+                  <div class="apx-dropdown-menu" role="menu">
+                    <button class="apx-dropdown-item" type="button" data-apx-toast-title="Duplicated" data-apx-toast-msg="Component duplicated." data-apx-toast-type="success"><i data-lucide="copy"></i> Duplicate</button>
+                    <button class="apx-dropdown-item" type="button" data-apx-toast-title="Exported" data-apx-toast-msg="HTML exported." data-apx-toast-type="default"><i data-lucide="download"></i> Export HTML</button>
+                    <button class="apx-dropdown-item" type="button" data-apx-toast-title="Settings" data-apx-toast-msg="Opened settings panel." data-apx-toast-type="default"><i data-lucide="settings"></i> Settings</button>
+                    <div class="apx-dropdown-divider"></div>
+                    <button class="apx-dropdown-item is-danger" type="button" data-apx-toast-title="Removed" data-apx-toast-msg="Demo item removed." data-apx-toast-type="error"><i data-lucide="trash-2"></i> Delete</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-dropdown</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 19. Toast Notifications -->
+          <article class="component-card" data-category="effects" data-snippet="toasts" data-keywords="toast notification snackbar popup alert">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">19</span> Toast Notifications</h3>
+                <p>Auto-dismissing corner notifications with semantic borders.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-primary" data-apx-toast-title="Copied!" data-apx-toast-msg="Component snippet ready to paste." data-apx-toast-type="success">
+                  <i data-lucide="bell-ring"></i> Success Toast
+                </button>
+                <button class="apx-btn apx-btn-secondary" data-apx-toast-title="Heads Up" data-apx-toast-msg="New APWEBX UI Kit update available." data-apx-toast-type="error">
+                  <i data-lucide="alert-triangle"></i> Red Alert Toast
+                </button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-toast</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 20. Animated Backgrounds -->
+          <article class="component-card is-wide" data-category="effects" data-snippet="animated-backgrounds" data-keywords="animated background aurora mesh grid glow">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">20</span> Animated Backgrounds</h3>
+                <p>Ambient red aurora mesh and scrolling SaaS grid backdrops.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-grid-2">
+                <div class="apx-bg-aurora">
+                  <div class="apx-bg-content">
+                    <h3 class="apx-card-title">Red Aurora Mesh</h3>
+                    <p class="apx-card-text">Smooth GPU-accelerated ambient glow.</p>
+                  </div>
+                </div>
+                <div class="apx-bg-grid">
+                  <div class="apx-bg-content">
+                    <h3 class="apx-card-title">Moving SaaS Grid</h3>
+                    <p class="apx-card-text">Subtle infinite grid pan with radial red core.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-bg-aurora / .apx-bg-grid</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 21. Icon, Group & Loading Buttons -->
+          <article class="component-card" data-category="buttons" data-snippet="icon-group-buttons" data-keywords="icon button group split loading spinner">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">21</span> Icon, Group &amp; Loading Buttons</h3>
+                <p>Square icon buttons, segmented button groups, and loading states.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage">
+                <button class="apx-btn apx-btn-primary apx-btn-icon" aria-label="Favorite"><i data-lucide="heart"></i></button>
+                <button class="apx-btn apx-btn-secondary apx-btn-icon" aria-label="Bookmark"><i data-lucide="bookmark"></i></button>
+                <div class="apx-btn-group" role="group" aria-label="View options">
+                  <button class="apx-btn apx-btn-secondary apx-btn-sm">Day</button>
+                  <button class="apx-btn apx-btn-primary apx-btn-sm">Week</button>
+                  <button class="apx-btn apx-btn-secondary apx-btn-sm">Month</button>
+                </div>
+                <button class="apx-btn apx-btn-primary apx-btn-loading"><span class="apx-btn-spinner"></span> Deploying...</button>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-btn-icon / .apx-btn-group</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 22. Stat / KPI Cards -->
+          <article class="component-card" data-category="cards" data-snippet="stat-cards" data-keywords="stat kpi metric analytics chart card">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">22</span> Stat / KPI Cards</h3>
+                <p>Analytics metric card with trend badge and sparkbar chart.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-stat-card">
+                  <div class="apx-stat-top">
+                    <span class="apx-stat-label">Monthly Active Users</span>
+                    <span class="apx-badge apx-badge-success">+24.8%</span>
+                  </div>
+                  <div class="apx-stat-value">48,920</div>
+                  <span class="apx-stat-trend">&uarr; 9,710 vs last month</span>
+                  <div class="apx-sparkbars" aria-hidden="true">
+                    <span style="height:35%"></span><span style="height:55%"></span>
+                    <span style="height:42%"></span><span style="height:70%"></span>
+                    <span style="height:64%"></span><span style="height:95%"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-stat-card</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 23. Testimonial Cards -->
+          <article class="component-card" data-category="cards" data-snippet="testimonial-cards" data-keywords="testimonial review quote stars card">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">23</span> Testimonial Cards</h3>
+                <p>Customer review card with red star rating and author badge.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-testimonial-card">
+                  <div class="apx-stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                  <p class="apx-testimonial-quote">&ldquo;APWEBX UI Kit cut our landing page build time in half. Every component looks sharp right out of the box.&rdquo;</p>
+                  <div class="apx-testimonial-author">
+                    <div class="apx-testimonial-avatar">RK</div>
+                    <div>
+                      <div class="apx-testimonial-name">Roshan Karthik</div>
+                      <div class="apx-testimonial-role">Frontend Lead, NovaWeb</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-testimonial-card</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 24. Feature Timeline -->
+          <article class="component-card" data-category="cards" data-snippet="timeline" data-keywords="timeline roadmap history milestone vertical">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">24</span> Feature Timeline</h3>
+                <p>Vertical release roadmap with glowing red milestone markers.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-timeline">
+                  <div class="apx-timeline-item">
+                    <span class="apx-timeline-dot"></span>
+                    <div class="apx-timeline-date">2026 &bull; v1.0.0</div>
+                    <h4 class="apx-timeline-title">Public Launch</h4>
+                    <p class="apx-timeline-text">Released 32 open-source components under MIT License.</p>
+                  </div>
+                  <div class="apx-timeline-item">
+                    <span class="apx-timeline-dot"></span>
+                    <div class="apx-timeline-date">2026 &bull; Beta</div>
+                    <h4 class="apx-timeline-title">APWEBX Theme System</h4>
+                    <p class="apx-timeline-text">Standardized Black &amp; Red design tokens and glow utilities.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-timeline</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 25. Accordion / FAQ -->
+          <article class="component-card" data-category="effects" data-snippet="accordion" data-keywords="accordion faq collapse expand panel">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">25</span> Accordion / FAQ</h3>
+                <p>Interactive expandable FAQ panels with animated chevron.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-accordion">
+                  <div class="apx-accordion-item is-open">
+                    <button class="apx-accordion-trigger" type="button" aria-expanded="true">
+                      <span>Is APWEBX UI Kit free for commercial use?</span>
+                      <i data-lucide="chevron-down" class="apx-accordion-icon"></i>
+                    </button>
+                    <div class="apx-accordion-content">Yes! It is released under the MIT License for personal and commercial projects.</div>
+                  </div>
+                  <div class="apx-accordion-item">
+                    <button class="apx-accordion-trigger" type="button" aria-expanded="false">
+                      <span>Do I need npm or React?</span>
+                      <i data-lucide="chevron-down" class="apx-accordion-icon"></i>
+                    </button>
+                    <div class="apx-accordion-content">No. Just HTML5, CSS3, and Vanilla JavaScript &mdash; open index.html directly.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-accordion</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 26. Tabs Component -->
+          <article class="component-card" data-category="effects" data-snippet="tabs" data-keywords="tabs switcher underline panel navigation">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">26</span> Tabs Component</h3>
+                <p>Interactive tabbed content switcher with red active underline.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-tabs">
+                  <div class="apx-tabs-list" role="tablist">
+                    <button class="apx-tab-btn is-active" type="button" data-apx-tab="overview" role="tab" aria-selected="true">Overview</button>
+                    <button class="apx-tab-btn" type="button" data-apx-tab="install" role="tab" aria-selected="false">Install</button>
+                    <button class="apx-tab-btn" type="button" data-apx-tab="tokens" role="tab" aria-selected="false">Tokens</button>
+                  </div>
+                  <div class="apx-tab-panel is-active" data-apx-panel="overview">Zero-dependency components built for modern SaaS sites.</div>
+                  <div class="apx-tab-panel" data-apx-panel="install">Link <code>components.css</code> and copy any markup snippet.</div>
+                  <div class="apx-tab-panel" data-apx-panel="tokens">Deep Black #080808, Primary Red #E50914, Neon Red #FF2020.</div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-tabs</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 27. Breadcrumbs -->
+          <article class="component-card" data-category="forms" data-snippet="breadcrumbs" data-keywords="breadcrumb navigation path hierarchy">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">27</span> Breadcrumbs</h3>
+                <p>Accessible page hierarchy trail with hover highlights.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-center">
+                <nav aria-label="Breadcrumb">
+                  <ol class="apx-breadcrumbs">
+                    <li><a href="#home">Home</a></li>
+                    <li class="apx-crumb-sep">/</li>
+                    <li><a href="#components">Components</a></li>
+                    <li class="apx-crumb-sep">/</li>
+                    <li class="apx-crumb-current" aria-current="page">Navigation</li>
+                  </ol>
+                </nav>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-breadcrumbs</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 28. Pagination -->
+          <article class="component-card" data-category="forms" data-snippet="pagination" data-keywords="pagination pages pager table nav">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">28</span> Pagination</h3>
+                <p>Interactive numbered page selector with active red glow.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-center">
+                <nav class="apx-pagination" aria-label="Pagination">
+                  <button class="apx-page-btn" type="button" aria-label="Previous">&lsaquo;</button>
+                  <button class="apx-page-btn is-active" type="button" data-page="1">1</button>
+                  <button class="apx-page-btn" type="button" data-page="2">2</button>
+                  <button class="apx-page-btn" type="button" data-page="3">3</button>
+                  <button class="apx-page-btn" type="button" data-page="4">4</button>
+                  <button class="apx-page-btn" type="button" aria-label="Next">&rsaquo;</button>
+                </nav>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-pagination</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 29. Select & Range Slider -->
+          <article class="component-card" data-category="forms" data-snippet="select-range" data-keywords="select dropdown range slider input value">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">29</span> Select &amp; Range Slider</h3>
+                <p>Styled dark select input and glowing slider with live readout.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-field">
+                  <label class="apx-label" for="demo-plan">Select Plan</label>
+                  <select id="demo-plan" class="apx-select">
+                    <option>Starter (Free)</option>
+                    <option selected>Pro Studio ($29/mo)</option>
+                    <option>Enterprise (Custom)</option>
+                  </select>
+                </div>
+                <div class="apx-field">
+                  <div class="apx-range-head">
+                    <span>Glow Intensity</span>
+                    <span class="apx-range-val" id="demo-glow-val">75%</span>
+                  </div>
+                  <input type="range" class="apx-range" min="0" max="100" value="75" data-range-output="demo-glow-val" data-range-suffix="%">
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-select / .apx-range</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 30. Avatar Stack & Status -->
+          <article class="component-card" data-category="cards" data-snippet="avatar-group" data-keywords="avatar stack team online status badge">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">30</span> Avatar Stack &amp; Status</h3>
+                <p>Overlapping team avatars with live online/busy status dots.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-center">
+                <div class="apx-avatar-group" aria-label="Active team members">
+                  <div class="apx-avatar is-red">AX<span class="apx-status-dot"></span></div>
+                  <div class="apx-avatar">MK<span class="apx-status-dot"></span></div>
+                  <div class="apx-avatar">DS<span class="apx-status-dot is-busy"></span></div>
+                  <div class="apx-avatar">TN</div>
+                  <div class="apx-avatar apx-avatar-count">+12</div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-avatar-group</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 31. Skeleton Loaders -->
+          <article class="component-card" data-category="effects" data-snippet="skeleton-loaders" data-keywords="skeleton shimmer placeholder loading card">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">31</span> Skeleton Loaders</h3>
+                <p>Smooth shimmer placeholders for async content loading states.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-col">
+                <div class="apx-skeleton-card" aria-label="Loading content">
+                  <div class="apx-skeleton-row">
+                    <div class="apx-skeleton apx-skeleton-circle"></div>
+                    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
+                      <div class="apx-skeleton apx-skeleton-line is-short"></div>
+                      <div class="apx-skeleton apx-skeleton-line is-med"></div>
+                    </div>
+                  </div>
+                  <div class="apx-skeleton apx-skeleton-line"></div>
+                  <div class="apx-skeleton apx-skeleton-line is-med"></div>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-skeleton</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 32. Command / Code Copy Box -->
+          <article class="component-card" data-category="effects" data-snippet="command-box" data-keywords="command cli terminal copy code snippet box">
+            <div class="component-header">
+              <div class="component-meta">
+                <h3><span class="component-num">32</span> Command / Code Copy Box</h3>
+                <p>Terminal command snippet with inline one-click copy action.</p>
+              </div>
+              <div class="view-tabs" role="tablist">
+                <button class="view-tab active" data-tab="preview" role="tab" aria-selected="true">Preview</button>
+                <button class="view-tab" data-tab="html" role="tab" aria-selected="false">HTML</button>
+                <button class="view-tab" data-tab="css" role="tab" aria-selected="false">CSS</button>
+              </div>
+            </div>
+            <div class="component-panel is-active" data-panel="preview">
+              <div class="preview-stage is-center">
+                <div class="apx-cmd-box">
+                  <code><span class="apx-cmd-prefix">$</span>git clone https://github.com/mahilancaris/apwebx-ui-kit.git</code>
+                  <button class="apx-cmd-copy" type="button" data-cmd="git clone https://github.com/mahilancaris/apwebx-ui-kit.git">Copy</button>
+                </div>
+              </div>
+            </div>
+            <div class="component-panel" data-panel="html"><div class="code-block-wrap"><pre><code data-code="html"></code></pre></div></div>
+            <div class="component-panel" data-panel="css"><div class="code-block-wrap"><pre><code data-code="css"></code></pre></div></div>
+            <div class="copy-bar">
+              <span class="copy-bar-label">.apx-cmd-box</span>
+              <div class="copy-actions">
+                <button class="copy-btn" data-copy="html"><i data-lucide="code-2"></i> Copy HTML</button>
+                <button class="copy-btn" data-copy="css"><i data-lucide="paintbrush"></i> Copy CSS</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Documentation Section -->
+    <section id="docs" class="section" style="border-top: 1px solid rgba(255,255,255,0.06);">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Documentation</span>
+            <h2 class="section-title">Quick Start in 30 Seconds</h2>
+            <p class="section-desc">No npm, no bundler, no build step. Drop in the stylesheet and script or copy individual snippets.</p>
+          </div>
+        </div>
+
+        <div class="docs-grid">
+          <div class="docs-card">
+            <h3><i data-lucide="download" style="color:#E50914;"></i> 1. Include Styles</h3>
+            <p>Link the standalone component stylesheet inside your <code>&lt;head&gt;</code> tag.</p>
+            <pre class="docs-snippet"><code>&lt;link rel="stylesheet" href="assets/css/components.css"&gt;</code></pre>
+          </div>
+          <div class="docs-card">
+            <h3><i data-lucide="code-2" style="color:#E50914;"></i> 2. Copy Components</h3>
+            <p>Use the Preview / HTML / CSS tabs above and paste any <code>.apx-*</code> markup into your page.</p>
+            <pre class="docs-snippet"><code>&lt;button class="apx-btn apx-btn-primary"&gt;
+  Get Started
+&lt;/button&gt;</code></pre>
+          </div>
+          <div class="docs-card">
+            <h3><i data-lucide="zap" style="color:#E50914;"></i> 3. Enable Interactivity</h3>
+            <p>Add <code>components.js</code> before <code>&lt;/body&gt;</code> for modals, dropdowns, and toast alerts.</p>
+            <pre class="docs-snippet"><code>&lt;script src="assets/js/components.js"&gt;&lt;/script&gt;</code></pre>
+          </div>
+        </div>
+
+        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;margin:0 0 14px;">Official APWEBX Color Tokens <span style="font-weight:400;font-size:0.86rem;color:#BDBDBD;">(click any swatch to copy hex)</span></h3>
+        <div class="palette-grid">
+          <div class="swatch" data-hex="#080808"><div class="swatch-color" style="background:#080808;"></div><div class="swatch-info"><div class="swatch-name">Deep Black</div><div class="swatch-hex">#080808</div></div></div>
+          <div class="swatch" data-hex="#101010"><div class="swatch-color" style="background:#101010;"></div><div class="swatch-info"><div class="swatch-name">Rich Black</div><div class="swatch-hex">#101010</div></div></div>
+          <div class="swatch" data-hex="#191919"><div class="swatch-color" style="background:#191919;"></div><div class="swatch-info"><div class="swatch-name">Charcoal</div><div class="swatch-hex">#191919</div></div></div>
+          <div class="swatch" data-hex="#E50914"><div class="swatch-color" style="background:#E50914;"></div><div class="swatch-info"><div class="swatch-name">Primary Red</div><div class="swatch-hex">#E50914</div></div></div>
+          <div class="swatch" data-hex="#FF2020"><div class="swatch-color" style="background:#FF2020;"></div><div class="swatch-info"><div class="swatch-name">Neon Red</div><div class="swatch-hex">#FF2020</div></div></div>
+          <div class="swatch" data-hex="#8B0000"><div class="swatch-color" style="background:#8B0000;"></div><div class="swatch-info"><div class="swatch-name">Dark Red</div><div class="swatch-hex">#8B0000</div></div></div>
+          <div class="swatch" data-hex="#FFFFFF"><div class="swatch-color" style="background:#FFFFFF;"></div><div class="swatch-info"><div class="swatch-name">White</div><div class="swatch-hex">#FFFFFF</div></div></div>
+          <div class="swatch" data-hex="#BDBDBD"><div class="swatch-color" style="background:#BDBDBD;"></div><div class="swatch-info"><div class="swatch-name">Light Gray</div><div class="swatch-hex">#BDBDBD</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About APWEBX -->
+    <section id="about" class="section" style="padding-top: 20px;">
+      <div class="container">
+        <div class="about-box">
+          <div>
+            <div class="about-tagline">IDEAS &bull; WEBSITES &bull; SOLUTIONS</div>
+            <h2>Built by APWEBX for Modern Developers</h2>
+            <p>APWEBX crafts fast, high-impact websites, web applications, and open-source developer tools. This UI Kit brings our signature Black &amp; Red aesthetic to everyone under the permissive MIT License.</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="https://apwebx.lk" target="_blank" rel="noopener" class="apx-btn apx-btn-primary">
+                <i data-lucide="globe"></i> Visit apwebx.lk
+              </a>
+              <a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener" class="apx-btn apx-btn-outline">
+                <i data-lucide="star"></i> Star on GitHub
+              </a>
+            </div>
+          </div>
+          <div class="about-pillars">
+            <div class="pillar">
+              <strong>Zero Dependencies</strong>
+              <span>Pure HTML5, CSS3, and Vanilla JS. Works directly by opening <code>index.html</code>.</span>
+            </div>
+            <div class="pillar">
+              <strong>GitHub Pages Ready</strong>
+              <span>Clean relative paths and semantic markup ready for instant public hosting.</span>
+            </div>
+            <div class="pillar">
+              <strong>Accessible &amp; Responsive</strong>
+              <span>Keyboard focus states, ARIA attributes, and mobile-first breakpoints.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Demo Modal Dialog -->
+  <div class="apx-modal-overlay" id="demo-modal" aria-hidden="true">
+    <div class="apx-modal" role="dialog" aria-modal="true" aria-labelledby="demo-modal-title">
+      <div class="apx-modal-header">
+        <h3 class="apx-modal-title" id="demo-modal-title">Confirm Action</h3>
+        <button class="apx-modal-close" data-apx-modal-close="demo-modal" aria-label="Close modal">
+          <i data-lucide="x" style="width:16px;height:16px;"></i>
+        </button>
+      </div>
+      <div class="apx-modal-body">
+        Are you ready to publish this release to your public <strong>apwebx-ui-kit</strong> GitHub repository?
+      </div>
+      <div class="apx-modal-footer">
+        <button class="apx-btn apx-btn-secondary apx-btn-sm" data-apx-modal-close="demo-modal">Cancel</button>
+        <button class="apx-btn apx-btn-primary apx-btn-sm" data-apx-modal-close="demo-modal" data-apx-toast-title="Published!" data-apx-toast-msg="Release action confirmed." data-apx-toast-type="success">Publish Now</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-wordmark">
+            <span>APWEB<span class="brand-x">X</span></span>
+            <span class="brand-tag">UI KIT</span>
+          </a>
+          <p>IDEAS &bull; WEBSITES &bull; SOLUTIONS</p>
+          <small>Open-source Black &amp; Red UI component library built with HTML5, CSS3, and Vanilla JavaScript.</small>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Components</h4>
+            <ul>
+              <li><a href="components/buttons.html">Buttons</a></li>
+              <li><a href="components/cards.html">Cards</a></li>
+              <li><a href="components/forms.html">Forms</a></li>
+              <li><a href="components/effects.html">Effects</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#docs">Documentation</a></li>
+              <li><a href="https://github.com/mahilancaris/apwebx-ui-kit" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="https://github.com/mahilancaris/apwebx-ui-kit/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributing</a></li>
+              <li><a href="https://apwebx.lk" target="_blank" rel="noopener">apwebx.lk</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 APWEBX. Released under the <a href="LICENSE">MIT License</a>.</span>
+        <span>Crafted with precision by <a href="https://apwebx.lk" target="_blank" rel="noopener">APWEBX</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="assets/js/components.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
